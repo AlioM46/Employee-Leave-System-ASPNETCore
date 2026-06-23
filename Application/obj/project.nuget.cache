@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "KYxwq/2Nla8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\aliom\\OneDrive\\Desktop\\EmployeeLeaveRequest\\Application\\Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\aliom\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
+    "C:\\Users\\aliom\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.1.1\\fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
+    "C:\\Users\\aliom\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\2.1.0\\microsoft.extensions.dependencyinjection.abstractions.2.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

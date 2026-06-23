@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Api",
+    "\\Domain",
+    "\\Domain\\Entities",
+    "\\Domain\\Enums"
+  ],
+  "SelectedNode": "\\Domain\\Entities\\LeaveRequest.cs",
+  "PreviewInSolutionExplorer": false
+}
